@@ -1,10 +1,13 @@
 {
-  "name": "Python Environment",
-  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "name": "Python and C++ Environment",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
   "customizations": {
     "vscode": {
       "extensions": [
-        "ms-python.python"
+        "ms-python.python",
+        "ms-vscode.cpptools"
       ]
     }
   }

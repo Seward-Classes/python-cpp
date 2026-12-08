@@ -6,6 +6,18 @@ __pycache__/
 # C extensions
 *.so
 
+# C/C++ compiled artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.dylib
+*.exe
+/HelloWorld
+/output/*
+!/output/.gitkeep
+
 # Distribution / packaging
 .Python
 build/
@@ -104,7 +116,11 @@ venv.bak/
 dmypy.json
 
 # IDE files
-.vscode/
+.vscode/*
+!.vscode/
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
 .idea/
 *.swp
 *.swo
